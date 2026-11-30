@@ -150,6 +150,25 @@ captura hojas de calculo:
 
 <img width="1920" height="1080" alt="Screenshot 2026-11-26 11 13 46" src="https://github.com/user-attachments/assets/cc9a360f-1d01-4aa4-a1f0-8510e1f7893f" />
 
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-30 13-10-08" src="https://github.com/user-attachments/assets/45297b1e-0119-4279-8473-f6506067b9dc" />
+
+
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-30 13-08-33" src="https://github.com/user-attachments/assets/f1099908-8f8a-408c-a763-cc401f7fa5ad" />
+
+
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-30 13-07-49" src="https://github.com/user-attachments/assets/d995842b-a19b-4d3f-82b1-4662f1b983de" />
+
+
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-30 13-07-15" src="https://github.com/user-attachments/assets/ea8ca649-4b3e-4000-8cb2-9e213a2c7d5b" />
+
+
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-30 13-06-35" src="https://github.com/user-attachments/assets/99ec9db5-44f4-4497-b3f3-0ab197760159" />
+
+
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-30 13-05-30" src="https://github.com/user-attachments/assets/9c783967-07da-4dce-9ecc-8e130d7e4e36" />
+
+
+<img width="1920" height="1080" alt="Captura de pantalla de 2026-11-30 13-04-46" src="https://github.com/user-attachments/assets/7c9e8d36-52a0-4540-9723-6fe7fe697844" />
 
 
 ---
